@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xi Tian — Home</title>
+  <meta name="description" content="Personal homepage of Xi Tian, student of Networking and Distributed Computing at XJTLU Entrepreneur College (Taicang).">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">Xi&nbsp;Tian</a>
+    <nav class="site-nav" id="site-nav">
+      <a href="#about">About</a>
+      <a href="#coursework">Coursework</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="theme-toggle" aria-label="Switch colour theme" title="Switch theme">◐</button>
+      <button class="icon-button" id="nav-toggle" aria-label="Toggle navigation" title="Menu">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Student · XJTLU Entrepreneur College (Taicang)</p>
+      <h1>Hello, I'm <span class="accent">Xi Tian</span>.</h1>
+      <p class="lead">
+        I study networking and distributed computing. I like building small systems that talk to
+        each other over sockets, looking at what really happens on the wire with packet captures,
+        and then scaling the same ideas up with Hadoop and Spark.
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="#coursework">See my coursework</a>
+        <a class="button" href="#contact">Get in touch</a>
+      </div>
+      <dl class="hero-facts">
+        <div><dt>Student ID</dt><dd>2471460</dd></div>
+        <div><dt>Module</dt><dd>CSI205TC Networking and Distributed Computing</dd></div>
+        <div><dt>Focus</dt><dd>networking · distributed systems · big data</dd></div>
+        <div><dt>Location</dt><dd>Taicang, Jiangsu</dd></div>
+      </dl>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About</h2>
+      <div class="two-column">
+        <p>
+          I am an undergraduate student at XJTLU Entrepreneur College (Taicang). In the module
+          Networking and Distributed Computing I worked through the whole path from one socket
+          connection to a cluster-style data pipeline: streaming video over TCP and UDP with
+          Python, analysing the traffic in Wireshark, writing a MapReduce engine from scratch,
+          running the same word count on Hadoop and Spark, and building a machine-learning
+          pipeline with Spark MLlib.
+        </p>
+        <p>
+          Outside of the module I am interested in how everyday applications depend on the
+          network: DNS lookups, TLS handshakes and HTTP/2 connections that usually stay
+          invisible until something goes wrong. This page is itself a small network
+          experiment — it is a static site served by GitHub Pages.
+        </p>
+      </div>
+    </section>
+
+    <section id="coursework" class="section">
+      <h2>Coursework</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Video streaming over TCP and UDP</h3>
+          <p>A Python server sends JPEG frames to a client at 30 fps over TCP and UDP. Wireshark captures on the loopback adapter are used to compare delivery, latency and throughput.</p>
+        </article>
+        <article class="card">
+          <h3>Network analysis of this page</h3>
+          <p>DNS, TCP and HTTPS traffic generated while loading this site is examined with nslookup, ping, tracert and Wireshark.</p>
+        </article>
+        <article class="card">
+          <h3>MapReduce from scratch</h3>
+          <p>A small MapReduce framework in pure Python: input splits, a map phase, a shuffle/sort phase on disk and a reduce phase, used to count words in three books.</p>
+        </article>
+        <article class="card">
+          <h3>Hadoop vs Spark word count</h3>
+          <p>The same word count implemented with Hadoop MapReduce (Java) and Spark (PySpark), run on the same 480 MB input stored in HDFS.</p>
+        </article>
+        <article class="card">
+          <h3>Machine learning with Spark MLlib</h3>
+          <p>A classification pipeline on the UCI bank marketing data set: preprocessing, logistic regression and random forest, evaluated with ROC AUC and confusion matrices.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="timeline">
+        <div class="item">
+          <h3>Socket video streaming and packet analysis <span class="tag">Python · Wireshark</span></h3>
+          <p>Frame protocol with sequence numbers and timestamps, two transports, automatic measurement of loss, latency and jitter, and tshark scripts for the capture analysis.</p>
+        </div>
+        <div class="item">
+          <h3>Mini MapReduce engine <span class="tag">Python · multiprocessing</span></h3>
+          <p>Hash partitioning of intermediate keys, spill files per reducer and a reduce phase that groups sorted key-value pairs; verified against an independent word count.</p>
+        </div>
+        <div class="item">
+          <h3>Big-data word count and ML pipeline <span class="tag">Java · Spark · MLlib</span></h3>
+          <p>Hadoop and Spark jobs on a single-node HDFS cluster in WSL, benchmarked on a 480 MB input, plus an MLlib pipeline with cross-validation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>Python <span data-level="4"></span></li>
+        <li>Java <span data-level="3"></span></li>
+        <li>Socket programming <span data-level="4"></span></li>
+        <li>Wireshark / tshark <span data-level="4"></span></li>
+        <li>Hadoop MapReduce <span data-level="3"></span></li>
+        <li>Apache Spark / MLlib <span data-level="3"></span></li>
+        <li>HTML / CSS / JavaScript <span data-level="3"></span></li>
+        <li>Linux / WSL <span data-level="4"></span></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>
+        The easiest way to reach me is by email:
+        <a href="mailto:xi.tian@student.xjtlu.edu.cn">xi.tian@student.xjtlu.edu.cn</a>.
+      </p>
+      <p>
+        This page is hosted on GitHub Pages. The repository with the source files is
+        <a href="https://github.com/" id="repo-link" rel="noopener">on GitHub</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Xi Tian · CSI205TC Networking and Distributed Computing</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
